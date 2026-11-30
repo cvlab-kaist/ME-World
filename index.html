@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/carlito@5/400-italic.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=9">
 </head>
 
 <body>
@@ -89,7 +89,7 @@
         <div class="teaser-container">
             <div class="video-container" style="max-width: 72rem; margin: 0 auto 2rem auto;">
                 <video class="hero-video" autoplay loop muted playsinline controls poster="assets/teaser_poster.jpg">
-                    <source src="videos/teaser_video.mp4" type="video/mp4">
+                    <source src="videos/overview_video.mp4" type="video/mp4">
                 </video>
             </div>
         </div>
@@ -144,25 +144,13 @@
                 <strong>two ego streams jointly</strong>, so the partner's hands, the counter and the objects being
                 handled agree across the two views.
             </p>
-            <div class="examples cols-2">
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/teaser/ours_1326e688_017304.mp4"></video>
-                    <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/teaser/ours_1326e688_032712.mp4"></video>
-                    <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/teaser/ours_1326e688_039048.mp4"></video>
-                    <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/teaser/ours_1326e688_053160.mp4"></video>
-                    <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                </div>
+            <div class="carousel" id="car-real" data-kind="pair" data-items="[{&quot;v&quot;: &quot;videos/gallery/real_02.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_02_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_02_b.jpg&quot;, &quot;c&quot;: &quot;Agent 2 uses a strainer to scoop vegetables from the pot held by Agent 1.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_03.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_03_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_03_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 stirs the vegetables in the pan with a wooden spoon while Agent 2 handles a purple bowl.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_04.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_04_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_04_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 stirs the food in the pan with a wooden spoon, and also picks up a spice container and places it on the counter.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_05.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_05_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_05_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 stirs the food in the pan with a wooden spatula while Agent 2 holds the handle of the pan.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_06.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_06_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_06_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 slices a green vegetable on a wooden cutting board with a knife.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_07.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_07_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_07_b.jpg&quot;, &quot;c&quot;: &quot;Agent 2 cuts a piece of meat on a wooden cutting board with a knife, while Agent 1&#x27;s hand is seen placing a lid on a pot on the stove.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_08.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_08_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_08_b.jpg&quot;, &quot;c&quot;: &quot;Agent 2 stands at the counter and uses a knife to slice a white block of food on a wooden cutting board.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_09.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_09_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_09_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 stirs a pan of food on the stove with a wooden spoon while holding the handle.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_11.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_11_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_11_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 peels garlic over the sink while Agent 2 washes food in a bowl.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_12.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_12_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_12_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 stirs food in a pan on the stove with a wooden spoon while holding the pan&#x27;s handle.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_13.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_13_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_13_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 uses a knife to chop food on a wooden cutting board. Agent 1 then places the knife down and moves their hands away from the cutting board.&quot;}, {&quot;v&quot;: &quot;videos/gallery/real_15.mp4&quot;, &quot;a&quot;: &quot;images/gallery/real_15_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/real_15_b.jpg&quot;, &quot;c&quot;: &quot;Agent 2 washes a pan in the sink using a sponge and then rinses it under the running faucet. Agent 1&#x27;s hand is visible at the bottom of the frame, holding a bowl of food.&quot;}]">
+            <div class="stage s3"><figure class="ff"><img class="ff-a" alt=""><figcaption>First frame &middot; Agent 1</figcaption></figure><figure class="gen"><div class="cell"><video class="car-vid" loop muted playsinline></video><div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div></div><figcaption>Jointly generated ego streams</figcaption></figure><figure class="ff"><img class="ff-b" alt=""><figcaption>First frame &middot; Agent 2</figcaption></figure></div>
+            <div class="capbox"><p class="cmerged"></p></div>
+            <div class="carnav"><button class="car-prev" type="button" aria-label="Previous">&lsaquo;</button><span class="car-pos">1 / 12</span><button class="car-next" type="button" aria-label="Next">&rsaquo;</button></div>
+            <div class="thumbs"><button class="thumb is-current" type="button" data-k="0" aria-label="Example 1"><img src="images/gallery/real_02_t.jpg" loading="lazy" alt=""><span class="thumb-n">1</span></button><button class="thumb" type="button" data-k="1" aria-label="Example 2"><img src="images/gallery/real_03_t.jpg" loading="lazy" alt=""><span class="thumb-n">2</span></button><button class="thumb" type="button" data-k="2" aria-label="Example 3"><img src="images/gallery/real_04_t.jpg" loading="lazy" alt=""><span class="thumb-n">3</span></button><button class="thumb" type="button" data-k="3" aria-label="Example 4"><img src="images/gallery/real_05_t.jpg" loading="lazy" alt=""><span class="thumb-n">4</span></button><button class="thumb" type="button" data-k="4" aria-label="Example 5"><img src="images/gallery/real_06_t.jpg" loading="lazy" alt=""><span class="thumb-n">5</span></button><button class="thumb" type="button" data-k="5" aria-label="Example 6"><img src="images/gallery/real_07_t.jpg" loading="lazy" alt=""><span class="thumb-n">6</span></button><button class="thumb" type="button" data-k="6" aria-label="Example 7"><img src="images/gallery/real_08_t.jpg" loading="lazy" alt=""><span class="thumb-n">7</span></button><button class="thumb" type="button" data-k="7" aria-label="Example 8"><img src="images/gallery/real_09_t.jpg" loading="lazy" alt=""><span class="thumb-n">8</span></button><button class="thumb" type="button" data-k="8" aria-label="Example 9"><img src="images/gallery/real_11_t.jpg" loading="lazy" alt=""><span class="thumb-n">9</span></button><button class="thumb" type="button" data-k="9" aria-label="Example 10"><img src="images/gallery/real_12_t.jpg" loading="lazy" alt=""><span class="thumb-n">10</span></button><button class="thumb" type="button" data-k="10" aria-label="Example 11"><img src="images/gallery/real_13_t.jpg" loading="lazy" alt=""><span class="thumb-n">11</span></button><button class="thumb" type="button" data-k="11" aria-label="Example 12"><img src="images/gallery/real_15_t.jpg" loading="lazy" alt=""><span class="thumb-n">12</span></button></div>
             </div>
-            <span class="video-caption">Synchronized ego streams generated jointly on the real benchmark. Each clip shows Agent 1 (left) and Agent 2 (right) at the same instant.</span>
+            <span class="video-caption">The first frame given to the model is shown on the outside; the two jointly generated ego streams are in the middle, at the same instant. Click a thumbnail to play that example.</span>
         </div>
     </section>
 
@@ -172,53 +160,17 @@
             <h2 class="section-title" data-eyebrow="Results">Synthetic Worlds: Distinct Characters, Shared Scenes</h2>
             <p>
                 On the synthetic benchmark each agent is a different rigged avatar, so the model has to keep the
-                <strong>counterpart's identity</strong> stable while both viewpoints move. The third-person view
-                (TPV, the square tile at the right of each pair) is a separate camera placed in the scene so the
-                interaction can be read from outside; it is neither generated nor given to the model.
+                <strong>counterpart's identity</strong> stable while both viewpoints move. The first frame given to
+                the model for each agent is shown on the outside, and the two jointly generated ego streams in the
+                middle, at the same instant.
             </p>
-            <div class="examples cols-2">
-                <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/0000_gbw008_ixG058T006A021R004_w000_gen.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/gbw008_ixG058T006A021R004_w000_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/0001_gbw010_ixG057T000A001R006_w010_gen.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/gbw010_ixG057T000A001R006_w010_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/0003_g00703_ixG005T004A022R006_w009_gen.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/g00703_ixG005T004A022R006_w009_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/0004_g00166_ih1560_w000_gen.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/synthetic_teaser/g00166_ih1560_w000_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
+            <div class="carousel" id="car-synth" data-kind="pair" data-items="[{&quot;v&quot;: &quot;videos/gallery/synth_01.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_01_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_01_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 raises his right hand, and Agent 2 also raises his right hand to shake Agent 1&#x27;s hand.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_02.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_02_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_02_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 puts his hands on Agent 2&#x27;s shoulders, and they twirl and dance together.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_03.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_03_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_03_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 extends their right hand, and Agent 2 puts their left hand around Agent 1&#x27;s right arm. Then they walk forward together.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_04.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_04_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_04_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 trade punches before spinning around in tandem.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_07.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_07_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_07_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 stand side by side and bend over, bowing together.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_09.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_09_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_09_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 sit facing each other and begin a conversation.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_10.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_10_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_10_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 sit facing each other and have a conversation, with Agent 1 waving their right hand back and forth while Agent 2 uses their right hand to speak.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_11.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_11_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_11_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 stand facing each other and play rock-paper-scissors, extending their right hands and throwing a closed hand, paper and scissors in turn.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_12.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_12_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_12_b.jpg&quot;, &quot;c&quot;: &quot;The two agents clasp both hands as one pulls the other up from the ground, and they then walk forward together.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_13.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_13_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_13_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 extends their right hand to high-five Agent 2, and Agent 2 also extends their right hand to high-five. After high-fiving with the front and back of their hands, they briefly grasp each other&#x27;s hands.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_14.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_14_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_14_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 and Agent 2 stand facing each other, extending their hands to shake hands.&quot;}, {&quot;v&quot;: &quot;videos/gallery/synth_15.mp4&quot;, &quot;a&quot;: &quot;images/gallery/synth_15_a.jpg&quot;, &quot;b&quot;: &quot;images/gallery/synth_15_b.jpg&quot;, &quot;c&quot;: &quot;Agent 1 slightly lifts their right arm, and Agent 2 extends their left hand to hold Agent 1&#x27;s right hand. Then, Agent 1 and Agent 2 walk forward together.&quot;}]">
+            <div class="stage s3"><figure class="ff"><img class="ff-a" alt=""><figcaption>First frame &middot; Agent 1</figcaption></figure><figure class="gen"><div class="cell"><video class="car-vid" loop muted playsinline></video><div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div></div><figcaption>Jointly generated ego streams</figcaption></figure><figure class="ff"><img class="ff-b" alt=""><figcaption>First frame &middot; Agent 2</figcaption></figure></div>
+            <div class="capbox"><p class="cmerged"></p></div>
+            <div class="carnav"><button class="car-prev" type="button" aria-label="Previous">&lsaquo;</button><span class="car-pos">1 / 12</span><button class="car-next" type="button" aria-label="Next">&rsaquo;</button></div>
+            <div class="thumbs"><button class="thumb is-current" type="button" data-k="0" aria-label="Example 1"><img src="images/gallery/synth_01_t.jpg" loading="lazy" alt=""><span class="thumb-n">1</span></button><button class="thumb" type="button" data-k="1" aria-label="Example 2"><img src="images/gallery/synth_02_t.jpg" loading="lazy" alt=""><span class="thumb-n">2</span></button><button class="thumb" type="button" data-k="2" aria-label="Example 3"><img src="images/gallery/synth_03_t.jpg" loading="lazy" alt=""><span class="thumb-n">3</span></button><button class="thumb" type="button" data-k="3" aria-label="Example 4"><img src="images/gallery/synth_04_t.jpg" loading="lazy" alt=""><span class="thumb-n">4</span></button><button class="thumb" type="button" data-k="4" aria-label="Example 5"><img src="images/gallery/synth_07_t.jpg" loading="lazy" alt=""><span class="thumb-n">5</span></button><button class="thumb" type="button" data-k="5" aria-label="Example 6"><img src="images/gallery/synth_09_t.jpg" loading="lazy" alt=""><span class="thumb-n">6</span></button><button class="thumb" type="button" data-k="6" aria-label="Example 7"><img src="images/gallery/synth_10_t.jpg" loading="lazy" alt=""><span class="thumb-n">7</span></button><button class="thumb" type="button" data-k="7" aria-label="Example 8"><img src="images/gallery/synth_11_t.jpg" loading="lazy" alt=""><span class="thumb-n">8</span></button><button class="thumb" type="button" data-k="8" aria-label="Example 9"><img src="images/gallery/synth_12_t.jpg" loading="lazy" alt=""><span class="thumb-n">9</span></button><button class="thumb" type="button" data-k="9" aria-label="Example 10"><img src="images/gallery/synth_13_t.jpg" loading="lazy" alt=""><span class="thumb-n">10</span></button><button class="thumb" type="button" data-k="10" aria-label="Example 11"><img src="images/gallery/synth_14_t.jpg" loading="lazy" alt=""><span class="thumb-n">11</span></button><button class="thumb" type="button" data-k="11" aria-label="Example 12"><img src="images/gallery/synth_15_t.jpg" loading="lazy" alt=""><span class="thumb-n">12</span></button></div>
             </div>
-            <span class="video-caption">Generated ego pairs (left) with the corresponding third-person view, TPV (right).</span>
+            <span class="video-caption">Each agent is a different rigged avatar; the identity of the counterpart has to stay stable while both viewpoints move.</span>
         </div>
     </section>
 
@@ -231,47 +183,11 @@
                 stream to the joint sequence and generate <strong>three synchronized ego views</strong> of three
                 interacting avatars.
             </p>
-            <div class="examples">
-                <div class="triple-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp00_iter1000_gen3.mp4"></video>
-                        <div class="view-tags three"><span class="a">Agent 1</span><span class="b">Agent 2</span><span class="c">Agent 3</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp00_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="triple-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp01_iter200_gen3.mp4"></video>
-                        <div class="view-tags three"><span class="a">Agent 1</span><span class="b">Agent 2</span><span class="c">Agent 3</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp01_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="triple-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp03_iter200_gen3.mp4"></video>
-                        <div class="view-tags three"><span class="a">Agent 1</span><span class="b">Agent 2</span><span class="c">Agent 3</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp03_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
-                <div class="triple-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp05_iter200_gen3.mp4"></video>
-                        <div class="view-tags three"><span class="a">Agent 1</span><span class="b">Agent 2</span><span class="c">Agent 3</span></div>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/tp05_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
-                </div>
+            <div class="carousel" id="car-three" data-kind="side" data-items="[{&quot;v&quot;: &quot;videos/extended/agent3_1.mp4&quot;, &quot;s&quot;: &quot;videos/extended/agent3_1_tpv.mp4&quot;, &quot;c&quot;: &quot;Three synchronized ego views generated jointly for three interacting agents.&quot;, &quot;n&quot;: 3}, {&quot;v&quot;: &quot;videos/extended/agent3_2.mp4&quot;, &quot;s&quot;: &quot;videos/extended/agent3_2_tpv.mp4&quot;, &quot;c&quot;: &quot;Three synchronized ego views generated jointly for three interacting agents.&quot;, &quot;n&quot;: 3}, {&quot;v&quot;: &quot;videos/extended/agent3_3.mp4&quot;, &quot;s&quot;: &quot;videos/extended/agent3_3_tpv.mp4&quot;, &quot;c&quot;: &quot;Three synchronized ego views generated jointly for three interacting agents.&quot;, &quot;n&quot;: 3}, {&quot;v&quot;: &quot;videos/extended/agent3_4.mp4&quot;, &quot;s&quot;: &quot;videos/extended/agent3_4_tpv.mp4&quot;, &quot;c&quot;: &quot;Three synchronized ego views generated jointly for three interacting agents.&quot;, &quot;n&quot;: 3}]">
+            <div class="stage s31"><figure class="gen"><div class="cell"><video class="car-vid" loop muted playsinline></video><div class="view-tags three"><span class="a">Agent 1</span><span class="b">Agent 2</span><span class="c">Agent 3</span></div></div><figcaption>Jointly generated ego streams</figcaption></figure><figure class="side"><div class="cell"><video class="car-side" loop muted playsinline></video><span class="corner-tag">TPV</span></div><figcaption>Third-person reference view</figcaption></figure></div>
+            <div class="capbox"><p class="cmerged"></p></div>
+            <div class="carnav"><button class="car-prev" type="button" aria-label="Previous">&lsaquo;</button><span class="car-pos">1 / 4</span><button class="car-next" type="button" aria-label="Next">&rsaquo;</button></div>
+            <div class="thumbs"><button class="thumb is-current" type="button" data-k="0" aria-label="Example 1"><img src="images/extended/agent3_1_t.jpg" loading="lazy" alt=""><span class="thumb-n">1</span></button><button class="thumb" type="button" data-k="1" aria-label="Example 2"><img src="images/extended/agent3_2_t.jpg" loading="lazy" alt=""><span class="thumb-n">2</span></button><button class="thumb" type="button" data-k="2" aria-label="Example 3"><img src="images/extended/agent3_3_t.jpg" loading="lazy" alt=""><span class="thumb-n">3</span></button><button class="thumb" type="button" data-k="3" aria-label="Example 4"><img src="images/extended/agent3_4_t.jpg" loading="lazy" alt=""><span class="thumb-n">4</span></button></div>
             </div>
             <span class="video-caption">Three-agent generation. The third-person view is a visual reference only.</span>
 
@@ -285,26 +201,12 @@
             </p>
             <div class="examples cols-2">
                 <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/AR_stitched_g00537.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                        <span class="frames-label">221 frames, autoregressive</span>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/ar_g00537_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
+                    <div class="cell"><video loop muted playsinline preload="none" class="lazy-video" data-src="videos/extended/ar_1.mp4"></video><div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div><span class="frames-label">221 frames, autoregressive</span></div>
+                    <div class="cell"><video loop muted playsinline preload="none" class="lazy-video" data-src="videos/extended/ar_1_tpv.mp4"></video><span class="corner-tag">TPV (reference only)</span></div>
                 </div>
                 <div class="pair-row">
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/AR_stitched_g01002.mp4"></video>
-                        <div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div>
-                        <span class="frames-label">221 frames, autoregressive</span>
-                    </div>
-                    <div class="cell">
-                        <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/application/ar_g01002_thirdperson.mp4"></video>
-                        <span class="corner-tag">TPV (reference only)</span>
-                    </div>
+                    <div class="cell"><video loop muted playsinline preload="none" class="lazy-video" data-src="videos/extended/ar_2.mp4"></video><div class="view-tags two"><span class="a">Agent 1</span><span class="b">Agent 2</span></div><span class="frames-label">221 frames, autoregressive</span></div>
+                    <div class="cell"><video loop muted playsinline preload="none" class="lazy-video" data-src="videos/extended/ar_2_tpv.mp4"></video><span class="corner-tag">TPV (reference only)</span></div>
                 </div>
             </div>
             <span class="video-caption">Autoregressive two-agent generation over 221 frames. The third-person view is a visual reference only.</span>
@@ -396,53 +298,24 @@
                 are rendered into each view with one fixed colour per person, so the same person keeps the same
                 colour in every stream.
             </p>
-            <div class="video-grid cols-4">
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_real_ego_a_target.mp4"></video>
-                    <span class="cell-label ego-a">Agent 1: ego stream</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_real_ego_a_pose_person.mp4"></video>
-                    <span class="cell-label ego-a">Agent 1: shared action condition</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_real_ego_b_target.mp4"></video>
-                    <span class="cell-label ego-b">Agent 2: ego stream</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_real_ego_b_pose_person.mp4"></video>
-                    <span class="cell-label ego-b">Agent 2: shared action condition</span>
-                </div>
+            <div class="carousel" id="car-dreal" data-kind="row" data-items="[{&quot;v&quot;: [&quot;videos/data/real_1_l_rgb.mp4&quot;, &quot;videos/data/real_1_l_pose.mp4&quot;, &quot;videos/data/real_1_h_rgb.mp4&quot;, &quot;videos/data/real_1_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 1&quot;, &quot;m&quot;: null}, {&quot;v&quot;: [&quot;videos/data/real_2_l_rgb.mp4&quot;, &quot;videos/data/real_2_l_pose.mp4&quot;, &quot;videos/data/real_2_h_rgb.mp4&quot;, &quot;videos/data/real_2_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 2&quot;, &quot;m&quot;: null}, {&quot;v&quot;: [&quot;videos/data/real_3_l_rgb.mp4&quot;, &quot;videos/data/real_3_l_pose.mp4&quot;, &quot;videos/data/real_3_h_rgb.mp4&quot;, &quot;videos/data/real_3_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 3&quot;, &quot;m&quot;: null}, {&quot;v&quot;: [&quot;videos/data/real_4_l_rgb.mp4&quot;, &quot;videos/data/real_4_l_pose.mp4&quot;, &quot;videos/data/real_4_h_rgb.mp4&quot;, &quot;videos/data/real_4_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 4&quot;, &quot;m&quot;: null}, {&quot;v&quot;: [&quot;videos/data/real_5_l_rgb.mp4&quot;, &quot;videos/data/real_5_l_pose.mp4&quot;, &quot;videos/data/real_5_h_rgb.mp4&quot;, &quot;videos/data/real_5_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 5&quot;, &quot;m&quot;: null}, {&quot;v&quot;: [&quot;videos/data/real_6_l_rgb.mp4&quot;, &quot;videos/data/real_6_l_pose.mp4&quot;, &quot;videos/data/real_6_h_rgb.mp4&quot;, &quot;videos/data/real_6_h_pose.mp4&quot;], &quot;scene&quot;: &quot;kitchen 6&quot;, &quot;m&quot;: null}]">
+            <p class="rowlabel"></p><div class="rowwrap nomap"><div class="stage s4"><figure><video class="car-v0" loop muted playsinline></video><figcaption>Agent 1 &middot; ego stream</figcaption></figure><figure><video class="car-v1" loop muted playsinline></video><figcaption>Agent 1 &middot; action condition</figcaption></figure><figure><video class="car-v2" loop muted playsinline></video><figcaption>Agent 2 &middot; ego stream</figcaption></figure><figure><video class="car-v3" loop muted playsinline></video><figcaption>Agent 2 &middot; action condition</figcaption></figure></div></div>
+            <div class="carnav"><button class="car-prev" type="button" aria-label="Previous">&lsaquo;</button><span class="car-pos">1 / 6</span><button class="car-next" type="button" aria-label="Next">&rsaquo;</button></div>
+            <div class="thumbs"><button class="thumb is-current" type="button" data-k="0" aria-label="Example 1"><img src="images/data/real_1_t.jpg" loading="lazy" alt=""><span class="thumb-n">1</span></button><button class="thumb" type="button" data-k="1" aria-label="Example 2"><img src="images/data/real_2_t.jpg" loading="lazy" alt=""><span class="thumb-n">2</span></button><button class="thumb" type="button" data-k="2" aria-label="Example 3"><img src="images/data/real_3_t.jpg" loading="lazy" alt=""><span class="thumb-n">3</span></button><button class="thumb" type="button" data-k="3" aria-label="Example 4"><img src="images/data/real_4_t.jpg" loading="lazy" alt=""><span class="thumb-n">4</span></button><button class="thumb" type="button" data-k="4" aria-label="Example 5"><img src="images/data/real_5_t.jpg" loading="lazy" alt=""><span class="thumb-n">5</span></button><button class="thumb" type="button" data-k="5" aria-label="Example 6"><img src="images/data/real_6_t.jpg" loading="lazy" alt=""><span class="thumb-n">6</span></button></div>
             </div>
-
             <h3 class="subsection-title">Synthetic Multi-Agent Interactions</h3>
             <p>
                 Paired motions from Inter-X and InterHuman are retargeted onto rigged VRM avatars, placed at
                 validated anchors in indoor and outdoor Blender scenes, and rendered synchronously from two
                 head-mounted cameras. Rendered depth and instance masks give exact warped-scene, visibility, pose and
-                ray conditions for every frame.
+                ray conditions for every frame. One example per environment is shown; on the map,
+                <strong>yellow dots</strong> mark every capture position used in that environment across the
+                dataset and the <strong>red star</strong> is the position of the example shown.
             </p>
-            <div class="video-grid cols-5">
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_synth_ego_a_target.mp4"></video>
-                    <span class="cell-label ego-a">Agent 1: ego stream</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_synth_ego_a_pose_person.mp4"></video>
-                    <span class="cell-label ego-a">Agent 1: shared action condition</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_synth_ego_b_target.mp4"></video>
-                    <span class="cell-label ego-b">Agent 2: ego stream</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_synth_ego_b_pose_person.mp4"></video>
-                    <span class="cell-label ego-b">Agent 2: shared action condition</span>
-                </div>
-                <div class="cell">
-                    <video loop muted playsinline preload="none" class="lazy-video" data-src="videos/dataset/data_synth_external.mp4"></video>
-                    <span class="cell-label">Third-person view (TPV)</span>
-                </div>
+            <div class="carousel" id="car-dsynth" data-kind="row" data-items="[{&quot;v&quot;: [&quot;videos/data/synth_1_a_rgb.mp4&quot;, &quot;videos/data/synth_1_a_pose.mp4&quot;, &quot;videos/data/synth_1_b_rgb.mp4&quot;, &quot;videos/data/synth_1_b_pose.mp4&quot;], &quot;scene&quot;: &quot;hidden alley&quot;, &quot;m&quot;: &quot;images/data/synth_1_map.jpg&quot;}, {&quot;v&quot;: [&quot;videos/data/synth_2_a_rgb.mp4&quot;, &quot;videos/data/synth_2_a_pose.mp4&quot;, &quot;videos/data/synth_2_b_rgb.mp4&quot;, &quot;videos/data/synth_2_b_pose.mp4&quot;], &quot;scene&quot;: &quot;namaqualand&quot;, &quot;m&quot;: &quot;images/data/synth_2_map.jpg&quot;}, {&quot;v&quot;: [&quot;videos/data/synth_3_a_rgb.mp4&quot;, &quot;videos/data/synth_3_a_pose.mp4&quot;, &quot;videos/data/synth_3_b_rgb.mp4&quot;, &quot;videos/data/synth_3_b_pose.mp4&quot;], &quot;scene&quot;: &quot;pawn shop&quot;, &quot;m&quot;: &quot;images/data/synth_3_map.jpg&quot;}, {&quot;v&quot;: [&quot;videos/data/synth_4_a_rgb.mp4&quot;, &quot;videos/data/synth_4_a_pose.mp4&quot;, &quot;videos/data/synth_4_b_rgb.mp4&quot;, &quot;videos/data/synth_4_b_pose.mp4&quot;], &quot;scene&quot;: &quot;pine forest&quot;, &quot;m&quot;: &quot;images/data/synth_4_map.jpg&quot;}, {&quot;v&quot;: [&quot;videos/data/synth_5_a_rgb.mp4&quot;, &quot;videos/data/synth_5_a_pose.mp4&quot;, &quot;videos/data/synth_5_b_rgb.mp4&quot;, &quot;videos/data/synth_5_b_pose.mp4&quot;], &quot;scene&quot;: &quot;the shed&quot;, &quot;m&quot;: &quot;images/data/synth_5_map.jpg&quot;}, {&quot;v&quot;: [&quot;videos/data/synth_6_a_rgb.mp4&quot;, &quot;videos/data/synth_6_a_pose.mp4&quot;, &quot;videos/data/synth_6_b_rgb.mp4&quot;, &quot;videos/data/synth_6_b_pose.mp4&quot;], &quot;scene&quot;: &quot;verdant trail&quot;, &quot;m&quot;: &quot;images/data/synth_6_map.jpg&quot;}]">
+            <p class="rowlabel"></p><div class="rowwrap"><div class="stage s4"><figure><video class="car-v0" loop muted playsinline></video><figcaption>Agent 1 &middot; ego stream</figcaption></figure><figure><video class="car-v1" loop muted playsinline></video><figcaption>Agent 1 &middot; action condition</figcaption></figure><figure><video class="car-v2" loop muted playsinline></video><figcaption>Agent 2 &middot; ego stream</figcaption></figure><figure><video class="car-v3" loop muted playsinline></video><figcaption>Agent 2 &middot; action condition</figcaption></figure></div><figure class="map"><img class="mapimg" alt=""><figcaption>Capture positions in this environment</figcaption></figure></div>
+            <div class="carnav"><button class="car-prev" type="button" aria-label="Previous">&lsaquo;</button><span class="car-pos">1 / 6</span><button class="car-next" type="button" aria-label="Next">&rsaquo;</button></div>
+            <div class="thumbs"><button class="thumb is-current" type="button" data-k="0" aria-label="Example 1"><img src="images/data/synth_1_t.jpg" loading="lazy" alt=""><span class="thumb-n">1</span></button><button class="thumb" type="button" data-k="1" aria-label="Example 2"><img src="images/data/synth_2_t.jpg" loading="lazy" alt=""><span class="thumb-n">2</span></button><button class="thumb" type="button" data-k="2" aria-label="Example 3"><img src="images/data/synth_3_t.jpg" loading="lazy" alt=""><span class="thumb-n">3</span></button><button class="thumb" type="button" data-k="3" aria-label="Example 4"><img src="images/data/synth_4_t.jpg" loading="lazy" alt=""><span class="thumb-n">4</span></button><button class="thumb" type="button" data-k="4" aria-label="Example 5"><img src="images/data/synth_5_t.jpg" loading="lazy" alt=""><span class="thumb-n">5</span></button><button class="thumb" type="button" data-k="5" aria-label="Example 6"><img src="images/data/synth_6_t.jpg" loading="lazy" alt=""><span class="thumb-n">6</span></button></div>
             </div>
         </div>
     </section>
@@ -636,7 +509,7 @@
         }
 
         // ---- synchronized playback: every video in a grid starts together and stays aligned
-        const GROUP_SEL = '.video-grid, .examples';
+        const GROUP_SEL = '.video-grid, .examples, .stage';
         const groups = new Map();                      // container -> {videos:Set, started:bool, leader}
         function groupOf(video) {
             const el = video.closest(GROUP_SEL);
@@ -648,7 +521,7 @@
             g.started = true; clearTimeout(g.timer); g.timer = null;
             const ready = [...g.videos].filter(v => v.dataset.ready === '1'); g.leader = ready[0] || [...g.videos][0];
             ready.forEach(v => { try { v.currentTime = 0; } catch (e) {} v.play().catch(() => {}); });
-            g.leader.addEventListener('timeupdate', () => {
+            g.sync = () => {
                 const t = g.leader.currentTime;
                 g.videos.forEach(v => {
                     if (v === g.leader || !v.readyState) return;
@@ -658,7 +531,17 @@
                     }
                     if (v.paused) v.play().catch(() => {});
                 });
-            });
+            };
+            g.leader.addEventListener('timeupdate', g.sync);
+        }
+
+        // Forget a group's state so the next set of clips starts cleanly together
+        function resetGroup(el) {
+            const g = groups.get(el);
+            if (!g) return;
+            if (g.leader && g.sync) g.leader.removeEventListener('timeupdate', g.sync);
+            clearTimeout(g.timer);
+            g.started = false; g.timer = null; g.leader = null; g.sync = null; g.videos.clear();
         }
         function onReady(video) {
             const g = groupOf(video);
@@ -713,6 +596,61 @@
             videos.forEach(v => observer.observe(v));
         }
 
+        // ---- thumbnail galleries: one example on the stage, the rest as thumbnails
+        function initCarousels() {
+            document.querySelectorAll('.carousel').forEach(car => {
+                const items = JSON.parse(car.dataset.items), kind = car.dataset.kind;
+                const stage = car.querySelector('.stage');
+                const pos = car.querySelector('.car-pos');
+                const cm = car.querySelector('.cmerged'), rl = car.querySelector('.rowlabel');
+                const thumbs = [...car.querySelectorAll('.thumb')];
+                let k = 0, primed = false;
+
+                function show(i, scroll) {
+                    k = (i + items.length) % items.length;
+                    const it = items[k];
+                    if (kind === 'pair') {
+                        car.querySelector('.ff-a').src = it.a;
+                        car.querySelector('.ff-b').src = it.b;
+                    } else if (kind === 'row') {
+                        const mp = car.querySelector('.mapimg');
+                        if (mp) { mp.src = it.m || ''; mp.closest('figure').hidden = !it.m; }
+                    }
+                    if (primed) {
+                        resetGroup(stage);
+                        if (kind === 'pair') {
+                            loadVideo(car.querySelector('.car-vid'), it.v);
+                        } else if (kind === 'side') {
+                            loadVideo(car.querySelector('.car-vid'), it.v);
+                            const side = car.querySelector('.side');
+                            side.hidden = !it.s;
+                            stage.classList.toggle('noside', !it.s);
+                            if (it.s) loadVideo(car.querySelector('.car-side'), it.s);
+                        } else {
+                            it.v.forEach((src, j) => loadVideo(car.querySelector('.car-v' + j), src));
+                        }
+                    }
+                    if (rl) rl.textContent = it.scene || '';
+                    if (cm) cm.textContent = it.c ? '\u201C' + it.c + '\u201D' : '';
+                    pos.textContent = (k + 1) + ' / ' + items.length;
+                    thumbs.forEach((t, j) => t.classList.toggle('is-current', j === k));
+                    if (scroll) thumbs[k].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+                }
+
+                car.querySelector('.car-prev').addEventListener('click', () => show(k - 1, true));
+                car.querySelector('.car-next').addEventListener('click', () => show(k + 1, true));
+                thumbs.forEach(t => t.addEventListener('click', () => show(+t.dataset.k, true)));
+                show(0, false);
+
+                // the clips themselves wait until the gallery is close to the viewport
+                const io = new IntersectionObserver(entries => entries.forEach(e => {
+                    if (!e.isIntersecting || primed) return;
+                    primed = true; show(k, false); io.unobserve(car);
+                }), { rootMargin: '300px 0px' });
+                io.observe(car);
+            });
+        }
+
         // Comparison example switcher
         function initCompare() {
             const grid = document.getElementById('compare-grid');
@@ -749,6 +687,7 @@
             initScrollSpy();
             initFadeInAnimations();
             initLazyVideos();
+            initCarousels();
             initCompare();
             document.querySelectorAll('video.hero-video').forEach(hero => {
                 hero.addEventListener('playing', function onPlaying() {
